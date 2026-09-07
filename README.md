@@ -3,7 +3,7 @@
 ![Wide 16 9 Banner  Background Densely Packed With F](Images/wide-16-9-banner--background-densely-packed-with-f.jpg)
 
 # <center>About me:</center>
->Im'm **Unity game delevoper** with **4+ years** of expiriance. Over the years, I have completed more 
+>Im'm **Unity game delevoper** with **5+ years** of experience. Over the years, I have completed more 
 than 50 projects and am now focused on finding a team with whom I can continue my journey as a developer. 
 >Now im working on multiplatform game with rogue mechanics and repetitive player progression.
 >You can see source code down here. 
