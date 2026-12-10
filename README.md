@@ -1,143 +1,118 @@
-<center>Hi there, I'm Kirill 👋</center>
+# \<center>Hi there, I'm Kirill 👋\</center>
 
-<center>Senior Unity Game Developer</center>
-![Wide 16 9 Banner  Background Densely Packed With F](Images/wide-16-9-banner--background-densely-packed-with-f.jpg)
+# \<center>Senior Unity Game Developer\</center>
 
+\<p align="center">
+&#x20; \<img src="Images/wide-16-9-banner--background-densely-packed-with-f.jpg" width="100%" alt="Profile Banner">
+\</p>
 
+## \<center>🚀 About Me\</center>
 
-<p align="center">
-  <img src="Images/wide-16-9-banner--background-densely-packed-with-f.jpg" width="100%" alt="Profile Banner">
-</p>
+> I'm a **Unity Game Developer** with **5+ years of experience** in commercial and independent game development.
+>
+> - **50+ completed projects** across different genres and platforms.
+> - Specialized in gameplay programming, game systems, and technical solutions.
+> - Experienced in developing reusable tools and scalable gameplay systems.
+> - Interested in game architecture, AI, procedural generation, and performance optimization.
+>
+> 🎯 Currently focused on developing independent game projects and expanding my expertise in modern Unity technologies.
 
-<center>About Me</center>
+---
 
-I'm a Unity Game Developer with 5+ years of experience in commercial and independent game development.
+## \<center>💻 Featured Projects\</center>
 
-Throughout my career, I've worked on more than 50 projects, developing gameplay mechanics, game systems, editor tools, and cross-platform solutions.
+### 🎮 [Roguelike RPG](https://github.com/Kirill-Zhu/RougeLikeRPG)
 
-My main areas of interest are gameplay programming, system architecture, AI, procedural generation, and performance optimization.
+**Independent Game Project**
 
-Currently, I'm focused on developing independent game projects and expanding my expertise in modern Unity technologies.
+A cross-platform roguelike RPG focused on replayability and character progression.
 
-<center>Featured Projects</center>
+**Key Features:**
 
-🎮 Roguelike RPG
+- Character classes and unique abilities
+- Procedurally generated locations
+- Combat and damage systems
+- Character progression and upgrades
+- Cross-platform support
 
-Independent Game Project
+**Tech Stack:**
+`Unity` `C#` `Zenject` `R3` `Addressables` `UniTask` `DOTween` `FMOD`
 
->[RogueLikeRPG](https://github.com/Kirill-Zhu/RougeLikeRPG/tree/5083e7ee1548881ce83fc441a42363165232fa36) :fox_face:
- 
- ><img src="Images/ChooseCharacter.gif" width="300" alt="GamePlay">
- ><img src="Images/LvlUp.gif" width="300" alt="Lvl">
+---
 
-A cross-platform roguelike RPG featuring:
+### ⚙️ [ECS Pathfinding 3D](https://github.com/Kirill-Zhu/ECSPathfinding3D)
 
-Character classes and unique abilities
-
-Procedurally generated locations
-
-Combat and damage systems
-
-Character progression and upgrades
-
-Cross-platform support
-
-Technologies: Unity, C#, Zenject, R3, Addressables, UniTask, DOTween, FMOD.
-
-⚙️ ECS Pathfinding 3D
-
-Technical / R&D Project
+**Technical / R&D Project**
 
 A Flow Field pathfinding system built with Unity ECS.
 
-Dijkstra-based pathfinding
+**Key Features:**
 
-Multi-agent navigation
+- Dijkstra-based pathfinding
+- Multi-agent navigation
+- Dynamic crowd congestion handling
+- Periodic flow field recalculation
+- Runtime visualization and debugging
 
-Dynamic crowd congestion handling
+**Tech Stack:**
+`Unity 6` `C#` `Entities (ECS)` `Unity Physics`
 
-Periodic flow field recalculation
+*🚧 Work in Progress*
 
-Runtime visualization and debugging
+---
 
-Technologies: Unity 6, C#, Entities (ECS), Unity Physics.
+### 🛠 [Unity Place Tool](https://github.com/Kirill-Zhu/UnityPlaceTool)
 
-Work in Progress.
+**Unity Editor Extension**
 
-🛠 Unity Place Tool
+A custom editor tool designed to improve object placement workflows in Unity scenes.
 
-Unity Editor Extension
+**Key Features:**
 
-A custom editor tool for efficient object placement in Unity scenes.
+- Prefab placement directly in Scene View
+- Configurable placement step
+- Object snapping functionality
 
-Prefab placement in Scene View
+**Tech Stack:**
+`Unity` `C#` `Editor Scripting`
 
-Configurable placement step
+---
 
-Object snapping functionality
+## \<center>🧰 Technical Skills\</center>
 
-Technologies: Unity, C#, Editor Scripting.
+| Category                 | Technologies & Expertise                                  |
+| :----------------------- | :-------------------------------------------------------- |
+| **Programming**          | C#                                                        |
+| **Game Development**     | Gameplay Programming, Game Systems, AI, Pathfinding       |
+| **Architecture**         | OOP, Data-Oriented Design, Reusable Systems               |
+| **Unity**                | ECS / DOTS, Editor Scripting, Addressables, Unity Physics |
+| **Frameworks**           | Zenject, R3, UniTask, DOTween                             |
+| **Audio & Monetization** | FMOD, IronSource / LevelPlay                              |
+| **Other**                | Procedural Generation, Cross-Platform Development         |
 
-<center>Technical Skills</center>
+---
 
-Programming Languages
+## \<center>📈 Experience\</center>
 
-C#
+- **5+ years** of Unity development experience.
+- **50+ projects** across commercial and independent development.
+- Development of gameplay mechanics and reusable systems.
+- Unity Editor extensions and custom development tools.
+- Cross-platform game development.
+- Technical research and performance optimization.
 
-Game Development
+---
 
-Gameplay Programming
+## \<center>🌐 Platforms\</center>
 
-Game Systems Architecture
+\<p align="center">   \<img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Windows">   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux">   \<img src="[https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" alt="Android"> \</p>
 
-AI & Pathfinding
+---
 
-Procedural Generation
+## \<center>📫 Contact\</center>
 
-Combat & Progression Systems
+\<p align="center">   \<a href="[https://github.com/Kirill-Zhu](https://github.com/Kirill-Zhu)">GitHub\</a> •   \<a href="[https://www.youtube.com/@KiZhuGames](https://www.youtube.com/@KiZhuGames)">YouTube\</a> •   \<a href="[https://t.me/KirillZhuravleff](https://t.me/KirillZhuravleff)">Telegram\</a> \</p>
 
-Cross-Platform Development
-
-Unity Technologies
-
-Unity ECS / DOTS
-
-Unity Editor Scripting
-
-Addressables
-
-Unity Physics
-
-Frameworks & Libraries
-
-Zenject
-
-R3
-
-UniTask
-
-DOTween
-
-FMOD
-
-IronSource / LevelPlay
-
-<center>Experience</center>
-
-5+ years in Unity game development
-
-50+ projects across commercial and independent development
-
-Experience developing gameplay systems and reusable tools
-
-Experience with cross-platform game development
-
-Technical R&D and performance-oriented programming
-
-<center>Platforms</center>
-
-Windows · Linux · Android
->You can see source code down here. 
 
 
 ### <center>  My social media and contacts
