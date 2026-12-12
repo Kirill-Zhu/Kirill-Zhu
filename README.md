@@ -1,5 +1,5 @@
 # <center>Hi there, I'm Kirill 👋</center>
-# <center>Senior Unity Game Developer</center>
+# <center> Unity Game Developer</center>
 
 <p align="center">
   <img src="Images/wide-16-9-banner--background-densely-packed-with-f.jpg" width="100%" alt="Profile Banner">
