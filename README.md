@@ -62,6 +62,25 @@ A Flow Field pathfinding system built with Unity ECS, designed for efficient nav
 
 ---
 
+### 🎬 [VAT Baker ECS / URP](https://github.com/Kirill-Zhu/VatBaker-ECS-UPR-Vers-)
+
+**Technical / R&D Project**
+
+A fork of VatBaker for baking Vertex Animation Textures and rendering animated meshes with Unity ECS, Entities Graphics, and URP.
+
+**Key Features:**
+- Vertex Animation Texture baking for Unity animations
+- ECS-compatible VAT rendering shader
+- Entities Graphics instancing support
+- 1,000-entity performance test scene
+- Baked mesh and texture asset workflow
+
+**Tech Stack:**
+
+`Unity 6` `C#` `URP` `Entities (ECS)` `Entities Graphics`
+
+---
+
 ### 🛠 [Unity Place Tool](https://github.com/Kirill-Zhu/UnityPlaceTool)
 
 **Unity Editor Extension**
